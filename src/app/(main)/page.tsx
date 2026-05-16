@@ -71,7 +71,6 @@ const skillGroups = [
       { name: "Tailwind CSS", Icon: SiTailwindcss, color: "text-cyan-400" },
       { name: "React", Icon: SiReact, color: "text-sky-400" },
       { name: "Next.js", Icon: SiNextdotjs, color: "text-foreground" },
-      { name: "Antigravity", Icon: SiReact, color: "text-primary" },
     ],
   },
   {
